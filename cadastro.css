@@ -1,0 +1,42 @@
+body {
+  background-color: #1e1d4c; /* azul escuro */
+  font-family: 'Poppins', sans-serif;
+}
+
+.cadastro-card {
+  background-color: #232259;
+  width: 900px;
+  max-width: 95%;
+}
+
+.form-label {
+  color: #ccc;
+}
+
+.form-control {
+  background-color: #4a497d;
+  border: none;
+  color: white;
+}
+
+.form-control::placeholder {
+  color: #d1d1e0;
+}
+
+.btn-light {
+  background-color: #9a9acb;
+  border: none;
+  color: #1e1d4c;
+  font-weight: 500;
+}
+
+.btn-outline-light {
+  border-color: #9a9acb;
+  color: #dcdcff;
+  font-weight: 500;
+}
+
+.btn-outline-light:hover {
+  background-color: #9a9acb;
+  color: #1e1d4c;
+}

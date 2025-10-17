@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Painel de Chamados</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="painel.css">
+</head>
+<body>
+  <div class="container-fluid min-vh-100 d-flex p-0">
+    
+    <!-- SIDEBAR -->
+    <div class="sidebar d-flex flex-column p-4">
+      <h5 class="text-center mb-4">Boas Vindas</h5>
+      <a href="#" class="nav-link text-white mb-2">Home</a>
+      <a href="#" class="nav-link text-white mb-2">+ Criar um chamado</a>
+
+      <div class="dropdown mb-2">
+        <a class="nav-link dropdown-toggle text-white" href="#" role="button" data-bs-toggle="dropdown">
+          Visualizar chamados
+        </a>
+        <ul class="dropdown-menu bg-dark-subtle">
+          <li><a class="dropdown-item" href="#">Abertos</a></li>
+          <li><a class="dropdown-item" href="#">Pendentes</a></li>
+          <li><a class="dropdown-item" href="#">Fechados</a></li>
+        </ul>
+      </div>
+
+      <a href="#" class="nav-link text-white mb-2">Reservas</a>
+      <a href="#" class="nav-link text-white">FAQ</a>
+    </div>
+
+    <!-- CONTEÚDO PRINCIPAL -->
+    <div class="content flex-grow-1 p-5">
+      <div class="row g-4">
+        <div class="col-md-6 col-lg-3">
+          <div class="card-custom text-center p-5">Criar um chamado</div>
+        </div>
+        <div class="col-md-6 col-lg-3">
+          <div class="card-custom text-center p-5">Abertos</div>
+        </div>
+        <div class="col-md-6 col-lg-3">
+          <div class="card-custom text-center p-5">Pendentes</div>
+        </div>
+        <div class="col-md-6 col-lg-3">
+          <div class="card-custom text-center p-5">Fechados</div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

@@ -1,0 +1,50 @@
+body {
+  background-color: #1e1d4c;
+  font-family: 'Poppins', sans-serif;
+  color: white;
+}
+
+/* Sidebar */
+.sidebar {
+  background-color: #4a497d;
+  width: 250px;
+  border-top-right-radius: 20px;
+  border-bottom-right-radius: 20px;
+}
+
+.sidebar h5 {
+  color: #ffffff;
+  font-weight: 500;
+}
+
+.sidebar .nav-link {
+  font-size: 0.95rem;
+  color: #e0e0ff;
+  text-decoration: none;
+}
+
+.sidebar .nav-link:hover {
+  color: #fff;
+  text-decoration: underline;
+}
+
+/* Área principal */
+.content {
+  background-color: #1e1d4c;
+}
+
+/* Cards */
+.card-custom {
+  background-color: #4a497d;
+  border-radius: 20px;
+  color: #e5e5ff;
+  font-size: 1rem;
+  font-weight: 500;
+  transition: transform 0.2s, background-color 0.3s;
+}
+
+.card-custom:hover {
+  background-color: #5d5c9a;
+  transform: scale(1.05);
+  cursor: pointer;
+}

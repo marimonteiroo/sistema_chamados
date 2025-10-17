@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Criar Chamado</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="criar_chamado.css">
+</head>
+<body>
+  <div class="container-fluid min-vh-100 d-flex p-0">
+
+    <!-- SIDEBAR -->
+    <div class="sidebar d-flex flex-column p-4">
+      <h5 class="text-center mb-4">Boas Vindas</h5>
+      <a href="#" class="nav-link text-white mb-2">Home</a>
+      <a href="#" class="nav-link text-white mb-2">+ Criar um chamado</a>
+      <div class="dropdown mb-2">
+        <a class="nav-link dropdown-toggle text-white" href="#" role="button" data-bs-toggle="dropdown">
+          Visualizar chamados
+        </a>
+        <ul class="dropdown-menu bg-dark-subtle">
+          <li><a class="dropdown-item" href="#">Abertos</a></li>
+          <li><a class="dropdown-item" href="#">Pendentes</a></li>
+          <li><a class="dropdown-item" href="#">Fechados</a></li>
+        </ul>
+      </div>
+      <a href="#" class="nav-link text-white mb-2">Reservas</a>
+      <a href="#" class="nav-link text-white">FAQ</a>
+    </div>
+
+    <!-- CONTEÚDO PRINCIPAL -->
+    <div class="content flex-grow-1 p-5 d-flex flex-column align-items-center justify-content-center">
+      <div class="form-card p-5 rounded-4 shadow-lg">
+        <form class="text-white">
+          <div class="mb-3">
+            <label for="tipo" class="form-label small">Tipo</label>
+            <select id="tipo" class="form-select rounded-pill">
+              <option selected>Selecione...</option>
+              <option>Manutenção</option>
+              <option>Suporte Técnico</option>
+              <option>Outros</option>
+            </select>
+          </div>
+          <div class="mb-3">
+            <label for="categoria" class="form-label small">Categoria</label>
+            <select id="categoria" class="form-select rounded-pill">
+              <option selected>Selecione...</option>
+              <option>Infraestrutura</option>
+              <option>Software</option>
+              <option>Equipamentos</option>
+            </select>
+          </div>
+          <div class="mb-3">
+            <label for="urgencia" class="form-label small">Urgência</label>
+            <select id="urgencia" class="form-select rounded-pill">
+              <option selected>Selecione...</option>
+              <option>Baixa</option>
+              <option>Média</option>
+              <option>Alta</option>
+            </select>
+          </div>
+          <div class="mb-3">
+            <label for="titulo" class="form-label small">Título</label>
+            <input type="text" id="titulo" class="form-control rounded-pill" placeholder="Digite o título do chamado">
+          </div>
+          <div class="mb-4">
+            <label for="descricao" class="form-label small">Descrição</label>
+            <textarea id="descricao" class="form-control rounded-4" rows="3" placeholder="Descreva o problema"></textarea>
+          </div>
+        </form>
+      </div>
+
+      <button class="btn btn-light rounded-pill px-5 mt-4">Enviar Mensagem</button>
+    </div>
+
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

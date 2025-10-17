@@ -1,0 +1,58 @@
+body {
+  background-color: #1e1d4c; /* azul escuro */
+  font-family: 'Poppins', sans-serif;
+}
+
+.login-card {
+  background-color: #232259;
+  width: 850px;
+  max-width: 95%;
+}
+
+.login-card h1 {
+  font-size: 2.5rem;
+}
+
+.login-card p {
+  color: #cfcff1;
+  font-size: 1rem;
+}
+
+.form-label {
+  color: #ccc;
+}
+
+.form-control {
+  background-color: #4a497d;
+  border: none;
+  color: white;
+}
+
+.form-control::placeholder {
+  color: #d1d1e0;
+}
+
+.btn {
+  font-weight: 500;
+}
+
+.btn-light {
+  background-color: #9a9acb;
+  border: none;
+  color: #1e1d4c;
+}
+
+.btn-outline-light {
+  border-color: #9a9acb;
+  color: #dcdcff;
+}
+
+.btn-outline-light:hover {
+  background-color: #9a9acb;
+  color: #1e1d4c;
+}
+
+.icon-container {
+  text-align: center;
+  margin-top: 40px;
+}

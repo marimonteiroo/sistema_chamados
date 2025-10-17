@@ -1,0 +1,72 @@
+body {
+  background-color: #1e1d4c;
+  font-family: 'Poppins', sans-serif;
+  color: white;
+}
+
+/* Sidebar */
+.sidebar {
+  background-color: #4a497d;
+  width: 250px;
+  border-top-right-radius: 20px;
+  border-bottom-right-radius: 20px;
+}
+
+.sidebar h5 {
+  color: #ffffff;
+  font-weight: 500;
+}
+
+.sidebar .nav-link {
+  font-size: 0.95rem;
+  color: #e0e0ff;
+  text-decoration: none;
+}
+
+.sidebar .nav-link:hover {
+  color: #fff;
+  text-decoration: underline;
+}
+
+/* Formulário */
+.form-card {
+  background-color: #4a497d;
+  width: 500px;
+  max-width: 90%;
+  color: #fff;
+}
+
+.form-label {
+  color: #ddd;
+}
+
+.form-select,
+.form-control {
+  background-color: #7a799f;
+  border: none;
+  color: #fff;
+}
+
+.form-select:focus,
+.form-control:focus {
+  outline: none;
+  box-shadow: 0 0 0 0.2rem rgba(180, 180, 255, 0.3);
+}
+
+.form-control::placeholder {
+  color: #dcdcff;
+}
+
+/* Botão */
+.btn-light {
+  background-color: #9a9acb;
+  border: none;
+  color: #1e1d4c;
+  font-weight: 500;
+  transition: background-color 0.3s, transform 0.2s;
+}
+
+.btn-light:hover {
+  background-color: #b0b0e0;
+  transform: scale(1.05);
+}
